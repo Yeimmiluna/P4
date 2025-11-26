@@ -1,0 +1,95 @@
+/* DEVELOPER: Yeimmi Luna, IS117-007, Fall 2025 */
+
+/* ------------------------------ */
+/* GLOBAL FONT + BODY */
+/* ------------------------------ */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background-color: #f8f9fa; /* light gray for contrast */
+    color: #212529;
+}
+
+/* ------------------------------ */
+/* HERO SECTION */
+/* ------------------------------ */
+.hero-section {
+    background-color: #ffffff;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* Make hero image consistent */
+.hero-section img {
+    max-height: 350px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ------------------------------ */
+/* FEATURED CARDS */
+/* ------------------------------ */
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Card spacing */
+.section-padding {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* ------------------------------ */
+/* NAVBAR */
+/* ------------------------------ */
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.35rem;
+}
+
+/* ------------------------------ */
+/* FOOTER */
+/* ------------------------------ */
+
+footer {
+    background-color: #212529;
+    color: #f8f9fa;
+}
+
+footer a {
+    color: #f8f9fa;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ------------------------------ */
+/* PAGE HEADINGS */
+/* ------------------------------ */
+
+h1, h2 {
+    font-weight: 600;
+}
+
+/* ------------------------------ */
+/* FORMS */
+/* ------------------------------ */
+
+form .form-control {
+    border-radius: 6px;
+}
+
+/* ------------------------------ */
+/* MOBILE FIXES */
+/* ------------------------------ */
+
+@media (max-width: 576px) {
+    .hero-section img {
+        max-height: 280px;
+    }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- DEVELOPER: Yeimmi Luna, IS117-007, Fall 2025 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Kitchen - All Recipes</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Campus Kitchen</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+
+                    <!-- Recipes Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="recipes.html"
+                           id="recipesDropdown" role="button" data-bs-toggle="dropdown"
+                           aria-expanded="false">Recipes</a>
+
+                        <ul class="dropdown-menu" aria-labelledby="recipesDropdown">
+                            <li><a class="dropdown-item active" href="recipes.html">All Recipes</a></li>
+                            <li><hr class="dropdown-divider"></li>
+
+                            <li><a class="dropdown-item" href="breakfast.html">Breakfast</a></li>
+                            <li><a class="dropdown-item" href="lunch.html">Lunch</a></li>
+                            <li><a class="dropdown-item" href="dinner.html">Dinner</a></li>
+                            <li><a class="dropdown-item" href="desserts.html">Desserts</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cooking_tips.html">Cooking Tips</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="grocery_tips.html">Grocery Tips</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-shrink-0">
+        <section class="section-padding">
+            <div class="container">
+
+                <h1 class="mb-4">All Recipes</h1>
+                <p class="mb-4">
+                    Explore easy, beginner-friendly meals you can make at home. Whether you need a quick breakfast 
+                    before class, a filling lunch, or a simple dinner, Campus Kitchen has you covered.
+                </p>
+
+           
+
+                <!-- Recipe category cards -->
+                <div class="row g-4 mt-2">
+
+                    <!-- Breakfast Card -->
+                    <div class="col-md-3">
+                        <div class="card h-100">
+                            <img src="../images/avocado-toast.jpg" 
+                                 class="card-img-top"
+                                 alt="Simple breakfast plate with toast and fruit.">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Breakfast</h5>
+                                <p class="card-text">Quick and healthy morning meals.</p>
+                                <a href="breakfast.html" class="btn btn-outline-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lunch Card -->
+                    <div class="col-md-3">
+                        <div class="card h-100">
+                            <img src="../images/chicken-wrap.jpg" 
+                                 class="card-img-top"
+                                 alt="Fresh and colorful lunch meal.">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Lunch</h5>
+                                <p class="card-text">Simple meals for busy days.</p>
+                                <a href="lunch.html" class="btn btn-outline-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dinner Card -->
+                    <div class="col-md-3">
+                        <div class="card h-100">
+                            <img src="../images/chicken-alfredo.jpg" 
+                                 class="card-img-top"
+                                 alt="Delicious homemade dinner plate.">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Dinner</h5>
+                                <p class="card-text">Easy, hearty meals for the evening.</p>
+                                <a href="dinner.html" class="btn btn-outline-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desserts Card -->
+                    <div class="col-md-3">
+                        <div class="card h-100">
+                            <img src="../images/chocolate-mug-cake.jpg" 
+                                 class="card-img-top"
+                                 alt="Sweet and simple homemade desserts.">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Desserts</h5>
+                                <p class="card-text">Sweet treats anyone can make.</p>
+                                <a href="desserts.html" class="btn btn-outline-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-auto bg-dark text-light py-3">
+        <div class="container text-center">
+            <small>
+                &copy; 2025 Campus Kitchen. All rights reserved. |
+                <a href="#" class="text-light text-decoration-none">Terms of Use</a> |
+                <a href="#" class="text-light text-decoration-none">Privacy Policy</a>
+            </small>
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
